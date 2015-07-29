@@ -2,7 +2,7 @@
 
 SACD includes various copy protection measures of which the most prominent is Pit Signal Processing (PSP). The first two generations of Sony's Playstation 3 (PS3) game console are capable of reading SACD ScarletBook and bypass the copy protection.
 
-This software makes use of the PS3 and gives you the option to backup your precious SACDs to a 1:1 decrypted ISO or you can choose to extract the individual tracks to DSDIFF (DFF) or DSF which allows you to create a [http://ps3sacd.com/dsddiscguide.html DSD disc].
+This software makes use of the PS3 and gives you the option to backup your precious SACDs to a 1:1 decrypted ISO or you can choose to extract the individual tracks to DSDIFF (DFF) or DSF which allows you to create a ![http://ps3sacd.com/dsddiscguide.html DSD disc].
 
 ## Getting Started
 
