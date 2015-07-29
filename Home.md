@@ -14,4 +14,4 @@ After weeks of testing (thank you Patrick!) and fixing bugs it's safe to say we'
 
 All coding & research is done in my spare time. If you would like to support me, you can do that here:
 
-![https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=5NY6MAQ9CNWUJ&lc=US&item_name=SACD-Ripper&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif]()
+![https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=5NY6MAQ9CNWUJ&lc=US&item_name=SACD-Ripper&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif](saassasa)
