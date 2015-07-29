@@ -6,7 +6,7 @@ This software makes use of the PS3 and gives you the option to backup your preci
 
 ## Getting Started
 
-I advise you to thoroughly read the [http://sacd-ripper.googlecode.com/svn/trunk/readme instructions] before you get started. In short you will need a SACD [http://ps3sacd.com/faq.html#_Toc180147566 compatible] PS3, and last but not least it needs to have a firmware smaller or equal to 3.55 else you won't be able to run the software. And no, a downgrade for a firmware higher than 3.55 is NOT available.
+I advise you to thoroughly read the [https://raw.githubusercontent.com/mrwicked/sacd-ripper/master/readme](instructions) before you get started. In short you will need a SACD [http://ps3sacd.com/faq.html#_Toc180147566 compatible] PS3, and last but not least it needs to have a firmware smaller or equal to 3.55 else you won't be able to run the software. And no, a downgrade for a firmware higher than 3.55 is NOT available.
 
 After weeks of testing (thank you Patrick!) and fixing bugs it's safe to say we've officially reached a stable version which makes SACD-Ripper version 0.21 our beta. From now on make sure you are running (version number should be displayed at startup) at least version 0.21 before reporting new bugs.
 
