@@ -24,6 +24,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * OPPO BDP-93
   * OPPO BDP-95
   * Pioneer BDP-140
+  * Pioneer BDP-150
   * Pioneer BDP-450 (added on 12/19/2015)
   * Sony BDP-S180
   * Sony BDP-S370
