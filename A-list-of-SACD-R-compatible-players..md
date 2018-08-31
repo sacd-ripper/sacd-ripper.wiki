@@ -121,6 +121,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Sony PlayStation3
   * Sony SCD XB940 QS
   * Sony SCD-555ES
+  * Sony SCD-C333ES
   * Sony SCD-CE595
   * Sony SCD-XA5400ES
   * Sony SCD-XB790
