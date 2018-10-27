@@ -30,10 +30,12 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Sony BDP-S370
   * Sony BDP-S370/BX37
   * Sony BDP-S380
+  * Sony BDP-S390 (up to firmware M11.R.0422)
   * Sony BDP-S470
   * Sony BDP-S480
   * Sony BDP-S570
   * Sony BDP-S580
+  * Sony BDP-S590 (up to firmware M12.R.0430)
   * Sony BDP-S780
   * Sony BDP-S870
   * Sony BDP-S970
@@ -63,6 +65,8 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Samsung HD941
   * Samsung HD945
   * Samsung HD950
+  * Sony BDP-S390 (downgrade firmware to M11.R.0422)
+  * Sony BDP-S590 (downgrade firmware to M12.R.0430)
   * Yamaha DVD-S657
   * Yamaha DVD-S1700
   * Yamaha DVD-S1800
