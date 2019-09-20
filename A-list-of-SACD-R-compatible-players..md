@@ -108,7 +108,6 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Philips DVD-963SA
   * Pioneer DV-563A
   * Pioneer DV-565A
-  * Pioneer DV-600AV
   * Pioneer DV-656A
   * Pioneer DV-733A
   * Pioneer DV-747A
