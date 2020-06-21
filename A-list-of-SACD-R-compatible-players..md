@@ -15,6 +15,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Denon DVD-A1XVA
   * Marantz DV7600
   * Marantz UD5005
+  * Marantz UD7007
   * NAD M5
   * NAD M55
   * NAD T585
