@@ -119,6 +119,8 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Pioneer DV-989AVi
   * Pioneer PD-D6-J
   * Sherwood Newcastle SD-871
+  * Sony DVP-CX777ES
+  * Sony DVP-CX985V
   * Sony DVP-NS700V
   * Sony DVP-NS90V
   * Sony DVP-NS900V
