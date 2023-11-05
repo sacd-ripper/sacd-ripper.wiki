@@ -135,6 +135,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Sony SCD-CE595
   * Sony SCD-XA5400ES
   * Sony SCD-XB790
+  * T+A MP 3100 HV
   * Yamaha CD-S1000
   * Yamaha CD-S2000
   * Yamaha DVD-S1500
