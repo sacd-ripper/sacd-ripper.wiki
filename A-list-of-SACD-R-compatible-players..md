@@ -43,6 +43,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Sony BDP-S970
   * Sony BDV-E870
   * Yamaha BD-S1067
+  * Yamaha BD-A1020
 
 ## Confirmed to play after (custom) firmware update
 
