@@ -82,7 +82,6 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Arcam DV137
   * Cambridge Audio DVD99
   * Cary DVD8
-  * Denon DVD-1920
   * Denon DVD-1930
   * Denon DVD-1940
   * Denon DVD-2900
