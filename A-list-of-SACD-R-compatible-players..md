@@ -55,7 +55,8 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Oppo DV-970HD
   * Oppo DV-980H
   * Oppo DV-981HD
-  * Philips DVP-5500S 
+  * Philips DVP-5500S
+  * Philips DVP-720SA
   * Pioneer DV-575A 
   * Pioneer DV-578A 
   * Pioneer DV-585A 
