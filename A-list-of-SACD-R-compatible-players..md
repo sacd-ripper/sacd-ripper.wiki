@@ -60,6 +60,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Pioneer DV-575A 
   * Pioneer DV-578A 
   * Pioneer DV-585A 
+  * Pioneer DV-588A (Flash DV-585A's custom firmware. Both devices are basically same.)
   * Pioneer DV-600AV
   * Pioneer DV-610AV
   * Pioneer DV-696AV 
