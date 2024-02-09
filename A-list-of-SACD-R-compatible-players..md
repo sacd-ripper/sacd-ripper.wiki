@@ -66,6 +66,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Pioneer DV-696AV 
   * Pioneer DV-LX50
   * Samsung HD745
+  * Samsung HD747
   * Samsung HD841
   * Samsung HD941
   * Samsung HD945
