@@ -50,6 +50,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * BBK DV727S
   * Cambridge Audio DVD89
   * Harman Kardon DVD47
+  * Marantz DV-6001
   * Marantz DV-7001
   * Onkyo DV-S502E
   * Oppo DV-970HD
@@ -92,7 +93,6 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * EMM Labs CDSD
   * Esoteric SZ-1s
   * Integra DPS-6.9
-  * Marantz DV-6001
   * Marantz DV-6400
   * Marantz DV-6500
   * Marantz DV-9500
