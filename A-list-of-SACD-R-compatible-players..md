@@ -75,7 +75,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Samsung HD945
   * Samsung HD950
   * Sony BDP-S390 (downgrade firmware to M11.R.0422)
-  * Sony BDP-S590 (downgrade firmware to M12.R.0430)
+  * Sony BDP-S590/S490 (downgrade firmware to M12.R.0430)
   * Yamaha DVD-S657
   * Yamaha DVD-S1700
   * Yamaha DVD-S1800
