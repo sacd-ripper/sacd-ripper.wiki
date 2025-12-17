@@ -37,7 +37,7 @@ Raw ISO images (SACD-R) that are burned to DVD-R can be played on several SACD p
   * Sony BDP-S480
   * Sony BDP-S570
   * Sony BDP-S580
-  * Sony BDP-S590 (up to firmware M12.R.0430)
+  * Sony BDP-S590/S490 (up to firmware M12.R.0430)
   * Sony BDP-S780
   * Sony BDP-S870
   * Sony BDP-S970
